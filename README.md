@@ -458,6 +458,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1689-partitioning-into-minimum-number-of-deci-binary-numbers](https://github.com/Sai-krishna2610/LeetCodeProblems/tree/master/1689-partitioning-into-minimum-number-of-deci-binary-numbers) |
 | [1758-minimum-changes-to-make-alternating-binary-string](https://github.com/Sai-krishna2610/LeetCodeProblems/tree/master/1758-minimum-changes-to-make-alternating-binary-string) |
 | [1784-check-if-binary-string-has-at-most-one-segment-of-ones](https://github.com/Sai-krishna2610/LeetCodeProblems/tree/master/1784-check-if-binary-string-has-at-most-one-segment-of-ones) |
+| [1844-replace-all-digits-with-characters](https://github.com/Sai-krishna2610/LeetCodeProblems/tree/master/1844-replace-all-digits-with-characters) |
 | [1888-minimum-number-of-flips-to-make-the-binary-string-alternating](https://github.com/Sai-krishna2610/LeetCodeProblems/tree/master/1888-minimum-number-of-flips-to-make-the-binary-string-alternating) |
 | [1903-largest-odd-number-in-string](https://github.com/Sai-krishna2610/LeetCodeProblems/tree/master/1903-largest-odd-number-in-string) |
 | [1927-sum-game](https://github.com/Sai-krishna2610/LeetCodeProblems/tree/master/1927-sum-game) |
