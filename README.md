@@ -539,6 +539,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0486-predict-the-winner](https://github.com/Sai-krishna2610/LeetCodeProblems/tree/master/0486-predict-the-winner) |
 | [0507-perfect-number](https://github.com/Sai-krishna2610/LeetCodeProblems/tree/master/0507-perfect-number) |
 | [0509-fibonacci-number](https://github.com/Sai-krishna2610/LeetCodeProblems/tree/master/0509-fibonacci-number) |
+| [0672-bulb-switcher-ii](https://github.com/Sai-krishna2610/LeetCodeProblems/tree/master/0672-bulb-switcher-ii) |
 | [0788-rotated-digits](https://github.com/Sai-krishna2610/LeetCodeProblems/tree/master/0788-rotated-digits) |
 | [0877-stone-game](https://github.com/Sai-krishna2610/LeetCodeProblems/tree/master/0877-stone-game) |
 | [1140-stone-game-ii](https://github.com/Sai-krishna2610/LeetCodeProblems/tree/master/1140-stone-game-ii) |
@@ -647,6 +648,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0110-balanced-binary-tree](https://github.com/Sai-krishna2610/LeetCodeProblems/tree/master/0110-balanced-binary-tree) |
 | [0530-minimum-absolute-difference-in-bst](https://github.com/Sai-krishna2610/LeetCodeProblems/tree/master/0530-minimum-absolute-difference-in-bst) |
+| [0672-bulb-switcher-ii](https://github.com/Sai-krishna2610/LeetCodeProblems/tree/master/0672-bulb-switcher-ii) |
 | [0783-minimum-distance-between-bst-nodes](https://github.com/Sai-krishna2610/LeetCodeProblems/tree/master/0783-minimum-distance-between-bst-nodes) |
 | [1022-sum-of-root-to-leaf-binary-numbers](https://github.com/Sai-krishna2610/LeetCodeProblems/tree/master/1022-sum-of-root-to-leaf-binary-numbers) |
 | [1202-smallest-string-with-swaps](https://github.com/Sai-krishna2610/LeetCodeProblems/tree/master/1202-smallest-string-with-swaps) |
@@ -714,6 +716,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0222-count-complete-tree-nodes](https://github.com/Sai-krishna2610/LeetCodeProblems/tree/master/0222-count-complete-tree-nodes) |
 | [0268-missing-number](https://github.com/Sai-krishna2610/LeetCodeProblems/tree/master/0268-missing-number) |
 | [0401-binary-watch](https://github.com/Sai-krishna2610/LeetCodeProblems/tree/master/0401-binary-watch) |
+| [0672-bulb-switcher-ii](https://github.com/Sai-krishna2610/LeetCodeProblems/tree/master/0672-bulb-switcher-ii) |
 | [1009-complement-of-base-10-integer](https://github.com/Sai-krishna2610/LeetCodeProblems/tree/master/1009-complement-of-base-10-integer) |
 | [1356-sort-integers-by-the-number-of-1-bits](https://github.com/Sai-krishna2610/LeetCodeProblems/tree/master/1356-sort-integers-by-the-number-of-1-bits) |
 | [1461-check-if-a-string-contains-all-binary-codes-of-size-k](https://github.com/Sai-krishna2610/LeetCodeProblems/tree/master/1461-check-if-a-string-contains-all-binary-codes-of-size-k) |
@@ -944,6 +947,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0301-remove-invalid-parentheses](https://github.com/Sai-krishna2610/LeetCodeProblems/tree/master/0301-remove-invalid-parentheses) |
 | [0322-coin-change](https://github.com/Sai-krishna2610/LeetCodeProblems/tree/master/0322-coin-change) |
 | [0530-minimum-absolute-difference-in-bst](https://github.com/Sai-krishna2610/LeetCodeProblems/tree/master/0530-minimum-absolute-difference-in-bst) |
+| [0672-bulb-switcher-ii](https://github.com/Sai-krishna2610/LeetCodeProblems/tree/master/0672-bulb-switcher-ii) |
 | [0783-minimum-distance-between-bst-nodes](https://github.com/Sai-krishna2610/LeetCodeProblems/tree/master/0783-minimum-distance-between-bst-nodes) |
 | [1096-brace-expansion-ii](https://github.com/Sai-krishna2610/LeetCodeProblems/tree/master/1096-brace-expansion-ii) |
 | [1202-smallest-string-with-swaps](https://github.com/Sai-krishna2610/LeetCodeProblems/tree/master/1202-smallest-string-with-swaps) |
